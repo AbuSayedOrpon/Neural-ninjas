@@ -2,8 +2,8 @@
 
 [![Live demo]( [https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white](https://neural-ninjas-tuxfgbtqjbdp2n6vsmhhem.streamlit.app/) )](https://neural-ninjas-churn-explorer.streamlit.app/)
 
-**Live app:** https://neural-ninjas-churn-explorer.streamlit.app/  ·  **GitHub:** https://github.com/AbuSayedOrpon/neural-ninjas-churn-explorer
-
+**Live app:** https://neural-ninjas-churn-explorer.streamlit.app/  ·  **GitHub:** [https://github.com/AbuSayedOrpon/neural-ninjas-churn-explorer
+](https://github.com/AbuSayedOrpon/Neural-ninjas/tree/main)
 Professional interactive dashboard and reproducible analysis using the supplied processed telecom churn data.
 
 ## Features
