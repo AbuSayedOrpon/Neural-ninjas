@@ -1,10 +1,10 @@
 # Neural Ninjas — Telecom Churn Explorer
 
 **Live app:** [[https://neural-ninjas-churn-explorer.streamlit.app/ ](https://neural-ninjas-tuxfgbtqjbdp2n6vsmhhem.streamlit.app/) ·  ](https://neural-ninjas-tuxfgbtqjbdp2n6vsmhhem.streamlit.app/)
-**GitHub:** [https://github.com/AbuSayedOrpon/neural-ninjas-churn-explorer
+**GitHub:** [[https://github.com/AbuSayedOrpon/neural-ninjas-churn-explorer
 ](https://github.com/AbuSayedOrpon/Neural-ninjas/tree/main)
 Professional interactive dashboard and reproducible analysis using the supplied processed telecom churn data.
-
+](https://github.com/AbuSayedOrpon/Neural-ninjas)
 ## Features
 - Interactive customer explorer with five filters, cohort charts, KPIs, and CSV export.
 - Welch statistical comparison with a clear association caveat.
